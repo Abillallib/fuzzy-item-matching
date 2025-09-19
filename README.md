@@ -1,6 +1,8 @@
 # Fuzzy Item Matching
 This repository contains a Python workflow to match items between two different systems or sources where the same items may be described differently with some amount of similarity. The workflow uses fuzzy string matching to identify likely matches and generates a similarity score for each match.
 
+This system is valuable wherever data comes from multiple sources with inconsistent naming, particularly for inventory, procurement, compliance, pricing, and analytics. It automates matching, reduces errors, and saves operational time.
+
 Key Features:
 
 Input Data:
